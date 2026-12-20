@@ -14,11 +14,16 @@ The analysis covers three store locations:
 - Hell's Kitchen
 - Lower Manhattan
 
+# Dashboard ( cumulative of all stores )
+<img width="802" height="416" alt="image" src="https://github.com/user-attachments/assets/34452083-3458-44cf-9925-9ed52977613f" />
 
 
 # 📊 Store-wise Sales Analysis & Insights
 
 ## 1. Astoria
+
+<img width="802" height="419" alt="image" src="https://github.com/user-attachments/assets/75c72f8b-ad68-41ae-b4c3-d8d276c6ac2d" />
+
 
 - **Revenue Trend:** Overall monthly revenue increased from January to June, with a temporary decline in February. Growth slowed in June.
 - **AOV & ASP:** Average Order Value (AOV) is approximately **$4.59**, while Average Selling Price (ASP) is **$3.27**, indicating an average of 1.4 products per transaction.
@@ -28,6 +33,7 @@ The analysis covers three store locations:
 - **Business Opportunity:** Introduce product bundles and cross-selling strategies to increase units per transaction and AOV.
 
 ## 2. Hell's Kitchen
+<img width="802" height="415" alt="image" src="https://github.com/user-attachments/assets/0183673d-1a70-4e97-bd75-7906252097ee" />
 
 - **Revenue Trend:** Generates the highest overall revenue among the three store locations.
 - **AOV & ASP:** Average Order Value (AOV) is approximately **$4.66**.
@@ -37,6 +43,7 @@ The analysis covers three store locations:
 - **Business Opportunity:** Optimise staffing during morning peak hours and explore afternoon promotions to improve demand during slower periods.
 
 ## 3. Lower Manhattan
+<img width="803" height="412" alt="image" src="https://github.com/user-attachments/assets/cdef118a-79be-44f9-9b53-13dae07968eb" />
 
 - **Revenue Trend:** Generates the lowest overall revenue among the three stores, despite having the highest Average Order Value.
 - **AOV & ASP:** Highest AOV among the three stores, approximately **$4.81**.
